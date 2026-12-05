@@ -8,7 +8,7 @@ toc: false
 
 Our mission is to conduct, support, and disseminate innovative research.
 
-[About the Foundation](about.qmd){.mf-btn} [Explore our databases](databases/resistance-training.qmd){.mf-btn .outline}
+[About the Foundation](about.qmd){.mf-btn} [Explore our databases](databases/index.qmd){.mf-btn .outline}
 :::
 
 ::: {.mf-signup}
@@ -36,7 +36,7 @@ This site is a clickable mock-up of the structure proposed in *Foundation site s
 
 ::: {.mf-cards}
 ::: {.mf-card}
-### Funding
+### [Funding](funding/index.qmd)
 Commissioned projects, topic calls and open calls, all funded as Registered Reports through PCI RR.
 
 - [Grants / accepting applications](funding/grants.qmd)
@@ -47,7 +47,7 @@ Commissioned projects, topic calls and open calls, all funded as Registered Repo
 :::
 
 ::: {.mf-card}
-### Projects
+### [Projects](projects/index.qmd)
 The research itself: our own work, funded work and syntheses built on our databases.
 
 - [Foundation led](projects/foundation-led.qmd)
@@ -57,7 +57,7 @@ The research itself: our own work, funded work and syntheses built on our databa
 :::
 
 ::: {.mf-card}
-### Databases
+### [Databases](databases/index.qmd)
 Living databases, each with an overview page and, once released, an explorer.
 
 - [Resistance training](databases/resistance-training.qmd) [v1.0]{.mf-tag .rel}
@@ -67,7 +67,7 @@ Living databases, each with an overview page and, once released, an explorer.
 :::
 
 ::: {.mf-card}
-### Resources
+### [Resources](resources/index.qmd)
 Guidance for investigators and for people interpreting research, plus the blog.
 
 - [Investigator resources](resources/investigator.qmd)

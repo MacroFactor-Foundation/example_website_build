@@ -14,7 +14,7 @@ Our mission is to elevate exercise science and sports nutrition research, and to
 
 In most cases, we believe that researchers are already conducting the best research they can with the resources they have available. However, a tight funding environment constrains sample sizes, study durations, and methodologies. By providing grant funding for more ambitious projects, we hope to facilitate tangible advances for the field. Crucially, this will include the sorts of "boring" [janitorial science](https://steele-research.com/notes/science-is-a-tower/) that's critically important and also woefully under-resourced.
 
-[On this site: [Funding](funding/grants.qmd) and [Projects › Funded](projects/funded.qmd)]{.mf-onsite}
+[On this site: [Funding](funding/index.qmd) and [Projects › Funded](projects/funded.qmd)]{.mf-onsite}
 
 ## Living evidence syntheses
 
@@ -38,7 +38,7 @@ As research plays an increasingly large role in resistance training practice, we
 
 Publishing and updating living evidence syntheses will require that we eventually identify and extract all of the relevant data from virtually every study ever performed that has a resistance training component. Every year, hundreds of researchers in our field collectively invest thousands of hours into systematic literature searches and data extraction. In almost every instance, most of that work should be redundant – they're largely identifying studies and extracting data that someone else has previously identified and extracted. However, there's no central repository for all of that extracted data, meaning each new project requires each new group of researchers to start from scratch, resulting in a massive waste of time and resources. We want to change that. All of the data we extract will be made available with rich, extensive, standardized fields to help facilitate evidence synthesis work for other researchers.
 
-[On this site: [Databases](databases/resistance-training.qmd)]{.mf-onsite}
+[On this site: [Databases](databases/index.qmd)]{.mf-onsite}
 
 ## Team
 

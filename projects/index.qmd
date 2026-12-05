@@ -1,0 +1,12 @@
+---
+title: "Projects"
+subtitle: "The research itself: our own work, the work we fund, and syntheses built on our databases."
+toc: false
+---
+
+::: {.mf-links}
+- [Foundation led](foundation-led.qmd)[Projects we lead ourselves: original empirical work and methods work that doesn't come from one of our databases.]{.mf-sub}
+- [Funded](funded.qmd)[Current and completed projects funded by the Foundation.]{.mf-sub}
+- [Evidence syntheses](evidence-syntheses.qmd)[Projects that answer substantive or methodological questions using one of our databases, including meta-science.]{.mf-sub}
+- [Other](other.qmd)[A placeholder for now: possibly projects led by other groups that use our open datasets or databases.]{.mf-sub}
+:::

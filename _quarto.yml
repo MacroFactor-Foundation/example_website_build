@@ -28,6 +28,9 @@ website:
     left:
       - text: Funding
         menu:
+          - text: "Funding overview"
+            href: funding/index.qmd
+          - text: "---"
           - text: Grants / accepting applications
             href: funding/grants.qmd
           - text: Registered Reports with PCI RR
@@ -40,6 +43,9 @@ website:
             href: funding/completed.qmd
       - text: Projects
         menu:
+          - text: "Projects overview"
+            href: projects/index.qmd
+          - text: "---"
           - text: Foundation led
             href: projects/foundation-led.qmd
           - text: Funded
@@ -50,6 +56,9 @@ website:
             href: projects/other.qmd
       - text: Databases
         menu:
+          - text: "Databases overview"
+            href: databases/index.qmd
+          - text: "---"
           - text: "Resistance training · v1.0"
             href: databases/resistance-training.qmd
           - text: "Resting energy expenditure · in progress"
@@ -60,6 +69,9 @@ website:
             href: databases/blood-pressure.qmd
       - text: Resources
         menu:
+          - text: "Resources overview"
+            href: resources/index.qmd
+          - text: "---"
           - text: Investigator resources
             href: resources/investigator.qmd
           - text: Interpretation resources
@@ -96,8 +108,8 @@ website:
 
       Structural preview only. All content is placeholder text.
     right: |
-      [Funding](/funding/grants.qmd) · [Projects](/projects/foundation-led.qmd) ·
-      [Databases](/databases/resistance-training.qmd) · [Resources](/resources/investigator.qmd) ·
+      [Funding](/funding/index.qmd) · [Projects](/projects/index.qmd) ·
+      [Databases](/databases/index.qmd) · [Resources](/resources/index.qmd) ·
       [About](/about.qmd) · [Site map](/sitemap.qmd)
 
       © 2026 MacroFactor Foundation
@@ -109,5 +121,6 @@ format:
     toc-depth: 2
     smooth-scroll: true
     anchor-sections: false
+    include-after-body: assets/nav.html
     filters:
       - filters/platform-banner.lua

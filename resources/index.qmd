@@ -1,0 +1,11 @@
+---
+title: "Resources"
+subtitle: "Guidance for researchers and for people reading research, and news from the Foundation."
+toc: false
+---
+
+::: {.mf-links}
+- [Investigator resources](investigator.qmd)[Guidance and tools for researchers. Contents to be scoped.]{.mf-sub}
+- [Interpretation resources](interpretation.qmd)[Help for coaches, clinicians and the public in reading research. Contents to be scoped.]{.mf-sub}
+- [Blog](blog/index.qmd)[News and commentary from the Foundation.]{.mf-sub}
+:::

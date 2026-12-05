@@ -1,0 +1,13 @@
+---
+title: "Funding"
+subtitle: "Commissioned projects, topic calls and open calls, all funded as Registered Reports through PCI RR."
+toc: false
+---
+
+::: {.mf-links}
+- [Grants / accepting applications](grants.qmd)[The kinds of grant we offer, how to apply, and the calls that are open now.]{.mf-sub}
+- [Registered Reports with PCI RR](registered-reports.qmd)[Every project we fund is a Registered Report. Applying for a grant and getting your Stage 1 manuscript reviewed are one process.]{.mf-sub}
+- [Expressions of interest](expressions-of-interest.qmd)[Tell us about an area that needs funding. Expressions of interest help us decide which grant calls to run.]{.mf-sub}
+- [Currently awarded / in progress](awarded.qmd)[Awards we have made that are still running. Each links to its project page.]{.mf-sub}
+- [Completed](completed.qmd)[Awards whose funded work has finished. Each links to its project page.]{.mf-sub}
+:::

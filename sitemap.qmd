@@ -13,7 +13,7 @@ The structure follows the proposal *Foundation site structure* (draft, 24 Novemb
 
 ::: {.mf-sitemap}
 - **[Home](index.qmd)**
-- **Funding**
+- **[Funding](funding/index.qmd)**, landing page
   - [Grants / accepting applications](funding/grants.qmd)
     - [Example commissioned project](funding/calls/commissioned-example.qmd) [Commissioned project]{.mf-tag .kind} [Forthcoming]{.mf-tag}, a call page
     - [2027 topic call: example topic](funding/calls/2027-research-grants.qmd) [Topic call]{.mf-tag .kind} [Open]{.mf-tag .open}, a call page
@@ -23,7 +23,7 @@ The structure follows the proposal *Foundation site structure* (draft, 24 Novemb
     - [App-based pragmatic trials](funding/calls/eoi-pragmatic-trials.qmd) [Open]{.mf-tag .open}, an area we're asking for EoIs in
   - [Currently awarded / in progress](funding/awarded.qmd), each award linking to its project page
   - [Completed](funding/completed.qmd), each award linking to its project page
-- **Projects**
+- **[Projects](projects/index.qmd)**, landing page
   - [Foundation led](projects/foundation-led.qmd)
     - [SESOI elicitation](projects/sesoi-elicitation.qmd) [In progress]{.mf-tag}
     - [GRADE for exercise and nutrition evidence](projects/grade.qmd) [In progress]{.mf-tag}
@@ -36,13 +36,13 @@ The structure follows the proposal *Foundation site structure* (draft, 24 Novemb
   - [Other](projects/other.qmd), placeholder
   - [[]{.mf-swatch .qd}Project site](project-site/index.qmd), one per project, built from its repo
     - [Manuscript](project-site/index.qmd) · [Lay article](project-site/lay-article.qmd) · [Outcome pages](project-site/outcomes.qmd) · [Secondary analyses](project-site/secondary-analyses.qmd) · [Supplementary materials](project-site/supplementary.qmd)
-- **Databases**
+- **[Databases](databases/index.qmd)**, landing page
   - [Resistance training](databases/resistance-training.qmd) [v1.0]{.mf-tag .rel}
     - [[]{.mf-swatch .qd}Database explorer ↗](https://macrofactor-foundation.github.io/example_database_hub/), one per released database (the live example hub)
   - [Resting energy expenditure](databases/resting-energy-expenditure.qmd) [In progress]{.mf-tag}
   - [Protein intake](databases/protein-intake.qmd) [In progress]{.mf-tag}
   - [Blood pressure](databases/blood-pressure.qmd) [In progress]{.mf-tag}, to confirm
-- **Resources**
+- **[Resources](resources/index.qmd)**, landing page
   - [Investigator resources](resources/investigator.qmd), to be scoped
   - [Interpretation resources](resources/interpretation.qmd), to be scoped
   - [Blog](resources/blog/index.qmd)

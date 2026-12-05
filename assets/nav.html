@@ -1,0 +1,35 @@
+<script>
+// Make each navbar dropdown heading (Funding, Projects, Databases, Resources)
+// link to its section landing page, as a WordPress menu would.
+// - Wide screens: hovering opens the dropdown (see theme CSS); clicking the
+//   heading goes to the landing page.
+// - Collapsed (mobile) menu: tapping the heading still opens the dropdown,
+//   whose first item, "Overview", is the landing page.
+(function () {
+  var meta = document.querySelector('meta[name="quarto:offset"]');
+  var offset = meta ? meta.getAttribute('content') : './';
+  var landing = {
+    'nav-menu-funding': 'funding/index.html',
+    'nav-menu-projects': 'projects/index.html',
+    'nav-menu-databases': 'databases/index.html',
+    'nav-menu-resources': 'resources/index.html'
+  };
+  var wide = window.matchMedia('(min-width: 992px)');
+  Object.keys(landing).forEach(function (id) {
+    var toggle = document.getElementById(id);
+    if (!toggle) return;
+    var url = offset + landing[id];
+    toggle.setAttribute('href', url);
+    toggle.addEventListener('click', function (e) {
+      if (!wide.matches) return; // let Bootstrap open the menu on mobile
+      e.preventDefault();
+      e.stopImmediatePropagation();
+      window.location.href = url;
+    }, true);
+    // Mark the heading as current on its landing page and section pages.
+    var section = landing[id].split('/')[0] + '/';
+    var here = window.location.pathname.replace(/\\/g, '/');
+    if (here.indexOf('/' + section) !== -1) toggle.classList.add('mf-section-active');
+  });
+})();
+</script>

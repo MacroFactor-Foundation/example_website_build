@@ -22,5 +22,5 @@ Each project page links to the database it came from.
 ::: {.mf-related}
 Related
 
-- **The databases** [Databases](../databases/resistance-training.qmd)
+- **The databases** [Databases](../databases/index.qmd)
 :::

@@ -1,0 +1,14 @@
+---
+title: "Databases"
+subtitle: "Living databases of exercise and nutrition research, each with an overview page and, once released, a database explorer."
+toc: false
+---
+
+::: {.mf-links}
+- [Resistance training](resistance-training.qmd) [v1.0]{.mf-tag .rel}[A living database of resistance training studies and their outcomes.]{.mf-sub}
+- [Resting energy expenditure](resting-energy-expenditure.qmd) [In progress]{.mf-tag}[Studies measuring resting energy expenditure in humans, extracted into one shared dataset.]{.mf-sub}
+- [Protein intake](protein-intake.qmd) [In progress]{.mf-tag}[A living database of studies on protein intake.]{.mf-sub}
+- [Blood pressure](blood-pressure.qmd) [In progress]{.mf-tag}[A living database of studies on blood pressure.]{.mf-sub}
+:::
+
+A version number such as [v1.0]{.mf-tag .rel} marks a released database with an explorer. Databases still in progress have an overview page with a preview of what's coming.
