@@ -1,6 +1,6 @@
 ---
 title: "Resting energy expenditure database"
-subtitle: "Placeholder: a living database of resting energy expenditure measurements."
+subtitle: "Studies measuring resting energy expenditure in humans, extracted into one shared dataset."
 ---
 
 ::: {.mf-status-row}

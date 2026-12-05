@@ -8,6 +8,7 @@ Each project page links to the database it came from.
 ## Resistance training database
 
 ::: {.mf-links}
+- [Proximity to Failure Living Evidence Synthesis](proximity-to-failure.qmd) [Living synthesis]{.mf-tag}[Routinely updated as new studies are added to the database]{.mf-sub}
 - [Example funded project A](example-funded-project.qmd) [In progress]{.mf-tag}[Also listed under Funded: one page, listed in both places]{.mf-sub}
 - [Meta-science of resistance training research](rt-meta-science.qmd) [Forthcoming]{.mf-tag}[Methodological questions about the literature itself]{.mf-sub}
 :::

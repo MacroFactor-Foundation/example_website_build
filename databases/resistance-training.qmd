@@ -30,6 +30,7 @@ A major version is a breaking schema change, a minor version adds studies or col
 ## Projects that use it
 
 ::: {.mf-links}
+- [Proximity to Failure Living Evidence Synthesis](../projects/proximity-to-failure.qmd) [Living synthesis]{.mf-tag}[Updated with each data release]{.mf-sub}
 - [Example funded project A](../projects/example-funded-project.qmd) [In progress]{.mf-tag}[Pinned to data-v1.0.0]{.mf-sub}
 - [Meta-science of resistance training research](../projects/rt-meta-science.qmd) [Forthcoming]{.mf-tag}
 :::

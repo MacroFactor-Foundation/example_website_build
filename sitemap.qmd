@@ -29,6 +29,7 @@ The structure follows the proposal *Foundation site structure* (draft, 24 Novemb
     - [Example funded project A](projects/example-funded-project.qmd) [In progress]{.mf-tag}, also listed under Evidence syntheses
     - [Example funded project B](projects/example-completed-project.qmd) [Completed]{.mf-tag}
   - [Evidence syntheses](projects/evidence-syntheses.qmd)
+    - [Proximity to Failure Living Evidence Synthesis](projects/proximity-to-failure.qmd) [Living synthesis]{.mf-tag}
     - [Meta-science of resistance training research](projects/rt-meta-science.qmd) [Forthcoming]{.mf-tag}
   - [Other](projects/other.qmd), placeholder
   - [[]{.mf-swatch .qd}Project site](project-site/index.qmd), one per project, built from its repo

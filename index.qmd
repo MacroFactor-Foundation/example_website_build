@@ -4,17 +4,32 @@ toc: false
 ---
 
 ::: {.mf-hero}
-# Open, rigorous evidence for nutrition and exercise science
+# Elevating the fields of exercise and nutrition science
 
-Placeholder mission line. The Foundation funds research, runs its own projects and maintains living databases that anyone can use.
+Our mission is to conduct, support, and disseminate innovative research.
 
-[Apply for funding](funding/grants.qmd){.mf-btn} [Explore our databases](databases/resistance-training.qmd){.mf-btn .outline}
+[About the Foundation](about.qmd){.mf-btn} [Explore our databases](databases/resistance-training.qmd){.mf-btn .outline}
+:::
+
+::: {.mf-signup}
+### Follow the Foundation's work
+
+Sign up to get updates when we have new research to share with you.
+
+```{=html}
+<form class="mf-signup-form" onsubmit="return false" aria-label="Newsletter sign-up (preview only)">
+  <input type="email" placeholder="Email address" aria-label="Email address" disabled>
+  <button type="submit" disabled>Sign up</button>
+</form>
+```
+
+[Preview only: the form is not connected.]{.mf-signup-note}
 :::
 
 ::: {.mf-notice}
 Structural preview
 
-This site is a clickable mock-up of the structure proposed in *Foundation site structure*. Page content is placeholder text. Every page shows a strip saying whether, in the real build, it would be a WordPress page or a Quarto site. See the [site map](sitemap.qmd) for every page at once.
+This site is a clickable mock-up of the structure proposed in *Foundation site structure*. The home page headline and the About page use copy from the current WordPress site; everything else is placeholder text. Every page shows a strip saying whether, in the real build, it would be a WordPress page or a Quarto site. See the [site map](sitemap.qmd) for every page at once.
 :::
 
 ## Four sections, plus About

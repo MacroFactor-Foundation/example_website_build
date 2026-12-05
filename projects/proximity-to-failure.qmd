@@ -1,0 +1,32 @@
+---
+title: "Proximity to Failure Living Evidence Synthesis"
+subtitle: "Placeholder: how close to failure sets are taken, and what that means for muscle growth and strength."
+---
+
+::: {.mf-status-row}
+[Living synthesis]{.mf-tag} [Evidence synthesis]{.mf-tag}
+:::
+
+## Overview
+
+Placeholder. A plain-language summary of the question and the current state of the evidence. As a living synthesis, it is re-run each time the resistance training database has a new data release.
+
+[Open the full project site](../project-site/index.qmd){.mf-btn}
+
+::: {.mf-related}
+Linked pages
+
+- **Built on** [Resistance training database](../databases/resistance-training.qmd) [v1.0]{.mf-tag .rel}, updated with each data release
+- **Listed under** [Projects › Evidence syntheses](evidence-syntheses.qmd)
+:::
+
+## Updates
+
+| Version | Data release | Date | DOI |
+|---|---|---|---|
+| Placeholder v1 | `data-v1.0.0` | Placeholder | 10.5281/zenodo.0000000 (placeholder) |
+
+## Materials
+
+- **Preregistration:** placeholder link
+- **Open data and code:** placeholder link

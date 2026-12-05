@@ -1,23 +1,90 @@
 ---
 title: "About"
-subtitle: "Our mission and the pursuits behind it."
 ---
 
-## Our mission
+Our mission is to elevate exercise science and sports nutrition research, and to increase public awareness and understanding of that research. To accomplish that goal, we will primarily focus on the following pursuits:
 
-Placeholder, as on the current site: one or two paragraphs on why the Foundation exists.
+1. [Funding important research](#funding-research)
+2. [Conducting and publishing living evidence syntheses](#living-evidence-syntheses)
+3. [Promoting methodological rigor and open science practices](#methodological-rigor-and-open-science)
+4. [Publishing and disseminating educational resources to help with research interpretation](#educational-resources)
+5. [Publishing and maintaining resource databases for researchers](#research-databases)
 
-## What we do
+## Funding research
 
-- **Fund research.** See [Funding](funding/grants.qmd).
-- **Run our own projects.** See [Projects › Foundation led](projects/foundation-led.qmd).
-- **Maintain living databases.** See [Databases](databases/resistance-training.qmd).
-- **Share what we learn.** See [Resources](resources/investigator.qmd).
+In most cases, we believe that researchers are already conducting the best research they can with the resources they have available. However, a tight funding environment constrains sample sizes, study durations, and methodologies. By providing grant funding for more ambitious projects, we hope to facilitate tangible advances for the field. Crucially, this will include the sorts of "boring" [janitorial science](https://steele-research.com/notes/science-is-a-tower/) that's critically important and also woefully under-resourced.
 
-## People
+[On this site: [Funding](funding/grants.qmd) and [Projects › Funded](projects/funded.qmd)]{.mf-onsite}
 
-Placeholder: team, board and advisers.
+## Living evidence syntheses
+
+Systematic reviews and meta-analyses can be immensely valuable, but many are [redundant](https://pubmed.ncbi.nlm.nih.gov/27620683/) or of [relatively low quality](https://link.springer.com/article/10.1007/s40279-022-01766-0), and even high-quality evidence syntheses become outdated as more research is published on a given topic. So, we aim to publish and routinely update rigorous living evidence syntheses on most topics that would be of interest to the resistance training population. This will ensure that researchers and practitioners always have access to trustworthy, up-to-date resources that summarize the state of the evidence.
+
+[On this site: [Projects › Evidence syntheses](projects/evidence-syntheses.qmd)]{.mf-onsite}
+
+## Methodological rigor and open science
+
+We believe every piece of research should contribute to the advancement of knowledge to the greatest extent possible. In many cases, extremely feasible tweaks to a study's design or analytical approach would be expected to increase its statistical power, the precision of its effect estimates, and the reproducibility of its results. Furthermore, open science practices like preregistration, publishing papers as registered reports, and providing open data and code make results more trustworthy, and make a study's results more useful for other researchers. So, we aim to promote these practices, and require them in studies that we fund.
+
+[On this site: [Investigator resources](resources/investigator.qmd) and [Projects › Foundation led](projects/foundation-led.qmd)]{.mf-onsite}
+
+## Educational resources
+
+As research plays an increasingly large role in resistance training practice, we believe it's important for practitioners to have the necessary knowledge and skills to read and interpret research like an expert. To that end, we aim to teach people about the nuances of research interpretation that go well beyond what they'd otherwise encounter in certification courses or on social media.
+
+[On this site: [Interpretation resources](resources/interpretation.qmd) and the [Blog](resources/blog/index.qmd)]{.mf-onsite}
+
+## Research databases
+
+Publishing and updating living evidence syntheses will require that we eventually identify and extract all of the relevant data from virtually every study ever performed that has a resistance training component. Every year, hundreds of researchers in our field collectively invest thousands of hours into systematic literature searches and data extraction. In almost every instance, most of that work should be redundant – they're largely identifying studies and extracting data that someone else has previously identified and extracted. However, there's no central repository for all of that extracted data, meaning each new project requires each new group of researchers to start from scratch, resulting in a massive waste of time and resources. We want to change that. All of the data we extract will be made available with rich, extensive, standardized fields to help facilitate evidence synthesis work for other researchers.
+
+[On this site: [Databases](databases/resistance-training.qmd)]{.mf-onsite}
+
+## Team
+
+::: {.mf-team}
+::: {.mf-person}
+### Dr. James Steele, PhD
+[Director]{.mf-role}
+
+James is a researcher working across the sport, exercise, and nutrition sciences, research methodology, philosophy of science, and meta-science. He received his PhD in Clinical Exercise Science from Southampton Solent University and, over nearly two decades, has held roles including Associate Professor at Solent University, Principal Investigator at the ukactive Research Institute, and Head of Research at Kieser Australia. He is currently an Adjunct Industry Associate Professor at RMIT University, and has led and collaborated on large multinational projects and served on national expert panels. His work is connected by a concern with how research questions are framed, how theories are constructed and tested, and how evidence should be generated, synthesised, and interpreted.
+:::
+
+::: {.mf-person}
+### Dr. Zac Robinson, PhD
+[Co-Director of Research Operations]{.mf-role}
+
+Zac is a researcher, coach, and science communicator. He received his PhD in integrative biology from Florida Atlantic University, where his dissertation examined the necessary methodology to quantify individual differences in response to resistance training.
+:::
+
+::: {.mf-person}
+### Dr. Josh Pelland, PhD
+[Co-Director of Research Operations]{.mf-role}
+
+Josh is an exercise scientist driven by the potential of innovative, rigorous, and efficient science to improve training practices, body composition, and health for trainees of all levels. He earned his PhD from Florida Atlantic University, where he researched how various training variables impact muscular adaptations.
+:::
+
+::: {.mf-person}
+### Jeff Nippard
+[Co-President]{.mf-role}
+
+Jeff is a science-based fitness educator, natural bodybuilder, powerlifter and researcher with a Bachelor of Science in Biochemistry, whose work focuses on making exercise and nutrition science accessible to a global audience. Through his YouTube videos, social media content, contributions to peer-reviewed research and original research initiatives, Jeff is dedicated to bridging the gap between academic research and real-world training, making evidence-based approaches to muscle growth, strength and human performance accessible to everyone.
+:::
+
+::: {.mf-person}
+### Greg Nuckols
+[Co-President]{.mf-role}
+
+Greg is a fitness blogger and former powerlifter who's passionate about the quality and accessibility of research.
+:::
+:::
 
 ## Contact
 
-Placeholder contact details.
+Placeholder: contact details to be added.
+
+| | |
+|---|---|
+| **General enquiries** | [email address] |
+| **Research and funding** | [email address] |
+| **Press** | [email address] |
