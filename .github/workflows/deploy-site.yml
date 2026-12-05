@@ -30,7 +30,15 @@ jobs:
   build:
     runs-on: ubuntu-24.04
     steps:
-      - uses: actions/checkout@v4
+      # This repo uses SHA-256 object IDs, which actions/checkout does not
+      # support (it initialises a SHA-1 repo), so check out with plain Git.
+      - name: Check out (SHA-256 repo)
+        run: |
+          git init --quiet --object-format=sha256 .
+          git remote add origin "https://github.com/${GITHUB_REPOSITORY}"
+          git fetch --quiet --depth 1 origin "${GITHUB_SHA}"
+          git checkout --quiet --detach FETCH_HEAD
+          git log --oneline -1
 
       - uses: quarto-dev/quarto-actions/setup@v2
         with:
