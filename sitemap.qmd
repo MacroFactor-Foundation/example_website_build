@@ -15,10 +15,12 @@ The structure follows the proposal *Foundation site structure* (draft, 24 Novemb
 - **[Home](index.qmd)**
 - **Funding**
   - [Grants / accepting applications](funding/grants.qmd)
-    - [2027 research grants: example topic](funding/calls/2027-research-grants.qmd) [Open]{.mf-tag .open}, a call page
-    - [Small grants for replication studies](funding/calls/replication-small-grants.qmd) [Forthcoming]{.mf-tag}, a call page
+    - [Example commissioned project](funding/calls/commissioned-example.qmd) [Commissioned project]{.mf-tag .kind} [Forthcoming]{.mf-tag}, a call page
+    - [2027 topic call: example topic](funding/calls/2027-research-grants.qmd) [Topic call]{.mf-tag .kind} [Open]{.mf-tag .open}, a call page
+    - [Open call for exercise and nutrition science](funding/calls/open-call.qmd) [Open call]{.mf-tag .kind} [Forthcoming]{.mf-tag}, a call page
+  - [Registered Reports with PCI RR](funding/registered-reports.qmd), how applying through PCI RR works
   - [Expressions of interest](funding/expressions-of-interest.qmd)
-    - [App-based pragmatic trials](funding/calls/eoi-pragmatic-trials.qmd) [Open]{.mf-tag .open}, a topic call page
+    - [App-based pragmatic trials](funding/calls/eoi-pragmatic-trials.qmd) [Open]{.mf-tag .open}, an area we're asking for EoIs in
   - [Currently awarded / in progress](funding/awarded.qmd), each award linking to its project page
   - [Completed](funding/completed.qmd), each award linking to its project page
 - **Projects**

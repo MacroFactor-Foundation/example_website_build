@@ -37,9 +37,10 @@ This site is a clickable mock-up of the structure proposed in *Foundation site s
 ::: {.mf-cards}
 ::: {.mf-card}
 ### Funding
-How our funding works: open calls, expressions of interest and the awards we have made.
+Commissioned projects, topic calls and open calls, all funded as Registered Reports through PCI RR.
 
 - [Grants / accepting applications](funding/grants.qmd)
+- [Registered Reports with PCI RR](funding/registered-reports.qmd)
 - [Expressions of interest](funding/expressions-of-interest.qmd)
 - [Currently awarded / in progress](funding/awarded.qmd)
 - [Completed](funding/completed.qmd)

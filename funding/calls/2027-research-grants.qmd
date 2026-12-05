@@ -1,21 +1,31 @@
 ---
-title: "2027 research grants: example topic"
-subtitle: "Call page: one per open grant call, with the details specific to that call."
+title: "2027 topic call: example topic"
+subtitle: "Call page for a topic call: investigator led, within a topic we set."
 ---
 
-[Open]{.mf-tag .open}
+::: {.mf-status-row}
+[Topic call]{.mf-tag .kind} [Open]{.mf-tag .open}
+:::
 
 | | |
 |---|---|
+| **Kind of call** | Topic call, investigator led |
 | **Status** | Open |
 | **Funding available** | Placeholder: up to £X per project, £Y in total |
 | **Duration** | Placeholder: up to 24 months |
 | **Deadline** | Placeholder: DD Month 2027, 17:00 UK time |
-| **Decisions by** | Placeholder: Month 2027 |
+| **How to apply** | Stage 1 Registered Report through [PCI RR](../registered-reports.qmd) |
+| **Handled by** | A PCI RR recommender from the Foundation |
 
 ## What this call is for
 
-Placeholder. Two or three paragraphs on the questions this call wants answered and why they matter.
+Placeholder. Two or three paragraphs on the topic, the kinds of questions we want answered within it, and why they matter. Applicants choose the question, design and analysis plan.
+
+## In scope
+
+- Placeholder: example question area
+- Placeholder: example question area
+- Substantive, methods and meta-science projects within the topic are all welcome
 
 ## Who can apply
 
@@ -23,19 +33,19 @@ Placeholder. Eligibility specific to this call, on top of the [general requireme
 
 ## How to apply
 
-Placeholder. What the application includes, and a link to the form.
+Write your application as a Stage 1 Registered Report and submit it to PCI RR, naming this call. A Foundation recommender checks it is in scope, independent reviewers review it, and a Stage 1 recommendation brings both funding and in-principle acceptance. [Full details](../registered-reports.qmd).
 
-[Start an application]{.mf-btn .disabled}
+[Submit to PCI RR ↗](https://rr.peercommunityin.org/){.mf-btn target="_blank"}
 
-## Assessment criteria
+## How it's assessed
 
-- Placeholder criterion one
-- Placeholder criterion two
-- Placeholder criterion three
+- Placeholder: importance of the question within the topic
+- Placeholder: rigour of the design and analysis plan
+- Placeholder: feasibility and value for money
 
 ::: {.mf-related}
 Related
 
-- **Back to** [Grants / accepting applications](../grants.qmd)
+- **How applying works** [Registered Reports with PCI RR](../registered-reports.qmd)
 - **Awards from past calls** [Currently awarded / in progress](../awarded.qmd)
 :::

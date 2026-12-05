@@ -26,7 +26,7 @@ Systematic reviews and meta-analyses can be immensely valuable, but many are [re
 
 We believe every piece of research should contribute to the advancement of knowledge to the greatest extent possible. In many cases, extremely feasible tweaks to a study's design or analytical approach would be expected to increase its statistical power, the precision of its effect estimates, and the reproducibility of its results. Furthermore, open science practices like preregistration, publishing papers as registered reports, and providing open data and code make results more trustworthy, and make a study's results more useful for other researchers. So, we aim to promote these practices, and require them in studies that we fund.
 
-[On this site: [Investigator resources](resources/investigator.qmd) and [Projects › Foundation led](projects/foundation-led.qmd)]{.mf-onsite}
+[On this site: [Registered Reports with PCI RR](funding/registered-reports.qmd), [Investigator resources](resources/investigator.qmd) and [Projects › Foundation led](projects/foundation-led.qmd)]{.mf-onsite}
 
 ## Educational resources
 

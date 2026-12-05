@@ -4,7 +4,7 @@ subtitle: "Awards whose funded work has finished. Each links to its project page
 ---
 
 ::: {.mf-links}
-- [Example funded project B](../projects/example-completed-project.qmd) [Completed]{.mf-tag}[Awarded from the 2025 pilot call · Placeholder: £X over 12 months · Published 2026]{.mf-sub}
+- [Example funded project B](../projects/example-completed-project.qmd) [Open call]{.mf-tag .kind} [Completed]{.mf-tag}[2025 open call · Placeholder: £X over 12 months · Stage 2 recommended by PCI RR and published 2026]{.mf-sub}
 :::
 
 ::: {.mf-related}

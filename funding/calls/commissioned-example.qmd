@@ -1,0 +1,50 @@
+---
+title: "Example commissioned project: a specified multi-site trial"
+subtitle: "Call page for a commissioned project: we have designed the study, and invite teams to deliver it."
+---
+
+::: {.mf-status-row}
+[Commissioned project]{.mf-tag .kind} [Forthcoming]{.mf-tag}
+:::
+
+| | |
+|---|---|
+| **Kind of call** | Commissioned project, similar to an invitation to tender |
+| **Status** | Forthcoming |
+| **Funding available** | Placeholder: up to £X for the specified project |
+| **How to apply** | Stage 1 Registered Report through [PCI RR](../registered-reports.qmd) |
+| **Handled by** | A PCI RR recommender from the Foundation |
+
+## The question
+
+Placeholder. The specific question this project will answer, or the hypothesis it will test, and why the Foundation has commissioned it.
+
+## What we have specified
+
+These parts of the Stage 1 Registered Report are set by the call. Applicants follow them as written.
+
+- **Hypotheses:** placeholder
+- **Design:** placeholder (e.g. a randomised trial across at least N sites)
+- **Primary outcome and how it is measured:** placeholder
+- **Sample size and its justification:** placeholder
+- **Analysis plan:** placeholder, with the analysis code published alongside the call where possible
+
+## What applicants propose
+
+- Who will deliver it: the team, sites and relevant experience
+- A timeline and a costed budget
+- How they will meet the specified protocol in practice
+- **Optional additions:** extra secondary outcomes or questions, especially where adding them makes efficient use of the funds. Additions must not compromise the specified protocol.
+
+## How it's assessed
+
+Placeholder. Reviewers judge whether the team can deliver the specified protocol to a high standard, and whether any additions are worthwhile, rather than re-examining the core design.
+
+[Applications not yet open]{.mf-btn .disabled}
+
+::: {.mf-related}
+Related
+
+- **How applying works** [Registered Reports with PCI RR](../registered-reports.qmd)
+- **Other kinds of grant** [Grants / accepting applications](../grants.qmd#kinds-of-grant)
+:::

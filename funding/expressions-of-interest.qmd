@@ -1,29 +1,55 @@
 ---
 title: "Expressions of interest"
-subtitle: "Tell us about an idea before it becomes a full application, or respond to a topic call."
+subtitle: "Tell us about an area that needs funding. Expressions of interest help us decide which grant calls to run."
 ---
 
-## How to submit an expression of interest
+An expression of interest (EoI) is **not an application for funding**. It's a way to tell us about an area of exercise or nutrition science that needs funding, and to suggest the call we could run to fund it. To apply for funding, respond to a call under [Grants](grants.qmd).
 
-Placeholder. Describe what an expression of interest (EOI) is for, what to include and what happens after one is submitted.
+## What an expression of interest can cover
 
-::: {.mf-steps}
-1. **Write a short outline** (placeholder: one page covering the question, approach and team).
-2. **Submit it** through the EOI form (placeholder link).
-3. **Hear back** within a stated time. Promising ideas may be invited to a full application under [Grants](grants.qmd).
+::: {.mf-cards}
+::: {.mf-card}
+### Substantive
+An unanswered question about exercise or nutrition that matters to researchers or practitioners, and that current funding isn't reaching.
 :::
 
-## Calls on specific topics
+::: {.mf-card}
+### Methods
+A methodological problem in the field, such as measurement, study design or analysis, and the work needed to address it.
+:::
 
-Where we want ideas on a particular question, the call gets its own page.
+::: {.mf-card}
+### Meta-science
+A question about the research itself: how it is done, reported, reviewed or used.
+:::
+
+::: {.mf-card}
+### A specific call
+A suggestion for a particular call: a commissioned project, a topic call, or a priority for our open call.
+:::
+:::
+
+## How to submit one
+
+::: {.mf-steps}
+1. **Write a short outline** (placeholder: around one page) covering the area, why it matters, why it isn't funded now, and the kind of call you think would work best.
+2. **Submit it** through the EoI form (placeholder link).
+3. **We review it** (placeholder: process and timescale). An EoI might shape a future topic call, become a commissioned project, or be noted as a priority for the open call.
+:::
+
+Submitting an EoI doesn't stop you applying when a call opens, and doesn't give you priority over other applicants.
+
+## Areas we're particularly interested in
+
+We sometimes ask for expressions of interest in a particular area.
 
 ::: {.mf-links}
-- [App-based pragmatic trials](calls/eoi-pragmatic-trials.qmd) [Open]{.mf-tag .open}[Placeholder: ideas for trials run through the MacroFactor app]{.mf-sub}
-- [Uses of the resistance training database]{.mf-name} [Forthcoming]{.mf-tag}[Placeholder: topic call to be announced]{.mf-sub}
+- [App-based pragmatic trials](calls/eoi-pragmatic-trials.qmd) [Open]{.mf-tag .open}[Questions that could be answered with trials run through the MacroFactor app]{.mf-sub}
 :::
 
 ::: {.mf-related}
 Related
 
-- **Full applications** [Grants / accepting applications](grants.qmd)
+- **Apply for funding** [Grants / accepting applications](grants.qmd)
+- **Kinds of grant** [Commissioned projects, topic calls and open calls](grants.qmd#kinds-of-grant)
 :::

@@ -1,0 +1,64 @@
+---
+title: "Registered Reports with PCI RR"
+subtitle: "Every project we fund is a Registered Report. Applying for a grant and getting your Stage 1 manuscript reviewed are one process."
+---
+
+::: {.mf-notice}
+Planned partnership
+
+The funder partnership with PCI RR described here is being set up. It will apply once our grant calls open.
+:::
+
+## Why Registered Reports
+
+We require open science practices in every study we fund: preregistration, open data and open code. We go one step further and require that funded work is carried out as a **Registered Report**. Reviewers assess the question, the methods and the analysis plan *before* data are collected. Once that plan is accepted, the results will be published whatever they show.
+
+This means peer review happens when it can still improve a study, and funded studies are judged on their design, not their results. It's the same reason we fund the "boring" but essential work described on our [About](../about.qmd) page.
+
+## Our partnership with PCI RR
+
+[Peer Community in Registered Reports (PCI RR)](https://rr.peercommunityin.org/) is a free, non-profit platform that peer reviews Registered Reports as preprints. We will be a **funder partner** of PCI RR. For our grant calls, the main route to apply is to submit your application to PCI RR as a **Stage 1 Registered Report**.
+
+::: {.mf-steps}
+1. **Find a call.** Check the [open calls](grants.qmd#open-calls) and read the call page, which says what the call expects and how much freedom applicants have.
+2. **Write your application as a Stage 1 Registered Report.** It covers the introduction, hypotheses, methods and analysis plan, plus the extra information the call asks for, such as costs, team and timeline (placeholder: format to be confirmed).
+3. **Submit it to PCI RR**, saying which Foundation call you are applying to.
+4. **Scope check by a Foundation recommender.** Your submission is handled by a PCI RR recommender from the Foundation, who first checks that it is within the scope of the call.
+5. **Independent peer review.** The recommender invites external, independent reviewers. We pay reviewers for their time (placeholder: rate to be confirmed).
+6. **Stage 1 recommendation.** You revise in response to the reviews. Once PCI RR recommends your Stage 1 manuscript:
+    - **your funding is approved**, and
+    - your manuscript gets **in-principle acceptance** from PCI RR-friendly journals.
+7. **Carry out the study** as planned, sharing data and code under the [R Reproducibility Rules](../resources/investigator.qmd).
+8. **Stage 2.** Submit the completed Stage 2 Registered Report to PCI RR. Once it is recommended, publish it in a PCI RR-friendly journal of your choice.
+:::
+
+::: {.mf-related}
+What a recommendation gives you
+
+- **Funding** Approved on Stage 1 recommendation; the award is then listed under [Currently awarded](awarded.qmd)
+- **Publication** In-principle acceptance at PCI RR-friendly journals, before any data are collected
+- **Project page** Your project gets a page under [Projects › Funded](../projects/funded.qmd)
+:::
+
+## Journals
+
+PCI RR-friendly journals have committed to accept Registered Reports that PCI RR recommends, without further peer review. For Foundation-funded work this includes:
+
+| Journal | Status |
+|---|---|
+| *Journal of Sport Sciences* | [Forthcoming]{.mf-tag} We are working with the journal to sign it up as PCI RR-friendly |
+| *PeerJ* | Placeholder: check against PCI RR's current list |
+| Other journals publishing exercise and nutrition science | Placeholder: list to be confirmed |
+
+PCI RR keeps the full, current [list of PCI RR-friendly journals](https://rr.peercommunityin.org/).
+
+## For reviewers
+
+We want reviewing for our calls to be rewarding, not one more unpaid task. Reviewers invited to Foundation submissions are paid for their time (placeholder: rate and process to be confirmed), and their reviews are published with the PCI RR recommendation.
+
+## Questions
+
+- **Is PCI RR the only route?** It is the primary route. Placeholder: whether there is an alternative route, and when, is to be confirmed.
+- **What if my Stage 1 isn't recommended?** Placeholder.
+- **Can I add questions to a commissioned project?** Yes. See [kinds of grant](grants.qmd#kinds-of-grant).
+- **Does PCI RR charge fees?** No. Placeholder: confirm any costs that can be included in a grant budget.

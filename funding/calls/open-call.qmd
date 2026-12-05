@@ -1,0 +1,29 @@
+---
+title: "Open call for exercise and nutrition science"
+subtitle: "Call page for an open call: investigator led, across our whole remit."
+---
+
+::: {.mf-status-row}
+[Open call]{.mf-tag .kind} [Forthcoming]{.mf-tag}
+:::
+
+| | |
+|---|---|
+| **Kind of call** | Open call, investigator led |
+| **Status** | Forthcoming |
+| **Scope** | The broad remit of exercise and nutrition science |
+| **Rounds** | Placeholder: rolling or annual, to be confirmed |
+| **How to apply** | Stage 1 Registered Report through [PCI RR](../registered-reports.qmd) |
+
+## What this call is for
+
+Placeholder. Important questions that don't fit a commissioned project or a current topic call. Substantive, methods and meta-science projects are all in scope.
+
+[Applications not yet open]{.mf-btn .disabled}
+
+::: {.mf-related}
+Related
+
+- **How applying works** [Registered Reports with PCI RR](../registered-reports.qmd)
+- **Other kinds of grant** [Grants / accepting applications](../grants.qmd#kinds-of-grant)
+:::

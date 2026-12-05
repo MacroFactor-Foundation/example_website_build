@@ -429,6 +429,8 @@ $mf-cross: #E8590C;
   margin-left: 0.35rem;
   &.rel { background: $mf-black; border-color: $mf-black; color: $mf-white; }
   &.open { background: $mf-blue-50; border-color: $mf-blue; color: $mf-blue-deep; }
+  // Kind of grant call: a type, not a status, so a square-ish outline.
+  &.kind { border-radius: 6px; border-color: $mf-content-tertiary; color: $mf-black; background: $mf-surface-secondary; }
 }
 .mf-status-row { margin: -0.5rem 0 1.75rem; }
 .mf-status-row .mf-tag:first-child { margin-left: 0; }
@@ -521,8 +523,10 @@ $mf-cross: #E8590C;
 
 // ---- numbered steps ---------------------------------------------------------------------
 
-.mf-steps ol { counter-reset: step; list-style: none; padding: 0; margin: 1.25rem 0 2rem; }
-.mf-steps li {
+.mf-steps > ol { counter-reset: step; list-style: none; padding: 0; margin: 1.25rem 0 2rem; }
+.mf-steps > ol > li ul { margin: 0.4rem 0 0; padding-left: 1.25rem; }
+.mf-steps > ol > li li { margin: 0.15rem 0; }
+.mf-steps > ol > li {
   counter-increment: step;
   position: relative;
   padding: 0.15rem 0 1.1rem 3rem;

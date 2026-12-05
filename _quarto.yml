@@ -30,6 +30,8 @@ website:
         menu:
           - text: Grants / accepting applications
             href: funding/grants.qmd
+          - text: Registered Reports with PCI RR
+            href: funding/registered-reports.qmd
           - text: Expressions of interest
             href: funding/expressions-of-interest.qmd
           - text: Currently awarded / in progress

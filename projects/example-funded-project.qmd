@@ -16,7 +16,8 @@ Placeholder. Two or three plain-language sentences on the question, why it matte
 ::: {.mf-related}
 Linked pages
 
-- **Funded by** [2026 research grants award](../funding/awarded.qmd), listed under Funding › Currently awarded
+- **Funded by** [2026 topic call award](../funding/awarded.qmd), listed under Funding › Currently awarded
+- **Registered Report** Stage 1 recommended by [PCI RR](../funding/registered-reports.qmd); in-principle acceptance at a PCI RR-friendly journal
 - **Built on** [Resistance training database](../databases/resistance-training.qmd) [v1.0]{.mf-tag .rel}, pinned to data release `data-v1.0.0`
 - **Listed under** [Projects › Funded](funded.qmd) and [Projects › Evidence syntheses](evidence-syntheses.qmd)
 :::
@@ -25,13 +26,14 @@ Linked pages
 
 | Stage | Status | Release and DOI |
 |---|---|---|
-| Preregistration | Done | `preregistration-v1.0.0` · 10.5281/zenodo.0000000 (placeholder) |
-| Preprint | In progress | Not yet released |
-| Publication | Not started | Not yet released |
+| Stage 1 Registered Report | Recommended by PCI RR · funding approved | `preregistration-v1.0.0` · 10.5281/zenodo.0000000 (placeholder) |
+| Data collection and analysis | In progress | |
+| Stage 2 Registered Report | Not started | Not yet released |
+| Publication | Not started | In-principle acceptance at a PCI RR-friendly journal |
 
 ## Materials
 
-- **Preregistration:** placeholder link
+- **Stage 1 Registered Report and PCI RR recommendation:** placeholder link
 - **Open data and code:** the project repo (placeholder link)
 - **Preprint:** to follow
 - **Journal page:** to follow

@@ -1,33 +1,44 @@
 ---
 title: "Grants / accepting applications"
-subtitle: "How our grant process works, and the calls that are open now."
+subtitle: "The kinds of grant we offer, how to apply, and the calls that are open now."
 ---
 
-## How the grant process works
+## Kinds of grant
 
-Placeholder. A short description of what the Foundation funds, who can apply and how decisions are made.
+We will run three kinds of call. They differ in how much of the project we specify and how much the applicants design.
 
-::: {.mf-steps}
-1. **Check the open calls** below, and read the call page for the details specific to that call.
-2. **Submit an application** through the form linked from the call page, before its deadline.
-3. **Review.** Applications are assessed against the published criteria by a panel (placeholder detail).
-4. **Decision and award.** Successful projects are listed under [Currently awarded / in progress](awarded.qmd) and get a project page under [Projects › Funded](../projects/funded.qmd).
-:::
+| | Commissioned project | Topic call | Open call |
+|---|---|---|---|
+| **Who designs the study** | We do. The question, hypotheses, methods and analysis plan are set out in the call | Applicants, within a topic we set | Applicants |
+| **Scope** | One specific project | A particular topic or question area | The broad remit of exercise and nutrition science, including methods and meta-science |
+| **What applicants propose** | How they will deliver it: team, sites, timeline and costs | The question, design and analysis plan | The question, design and analysis plan |
+| **Room to add to it** | Applicants can propose extra secondary outcomes or questions, especially where that makes efficient use of the funds | Full | Full |
+| **Closest to** | An invitation to tender | A themed funding call | A responsive-mode funding call |
+
+Each call page is labelled with its kind: [Commissioned project]{.mf-tag .kind} [Topic call]{.mf-tag .kind} [Open call]{.mf-tag .kind}
+
+## How to apply
+
+Whatever the kind of call, the main route to apply is the same: submit your application to [PCI RR](https://rr.peercommunityin.org/) as a **Stage 1 Registered Report**. A Foundation recommender checks it is in scope, independent reviewers (whom we pay) review it, and a Stage 1 recommendation brings both your funding and in-principle acceptance of the paper.
+
+[How Registered Reports with PCI RR work](registered-reports.qmd){.mf-btn}
 
 ## General requirements
 
+- Funded work is carried out as a Registered Report, through our funder partnership with PCI RR.
+- Open data and open code, following the R Reproducibility Rules.
 - Placeholder: eligibility (who can apply, and from where).
-- Placeholder: open science requirements, such as preregistration, open data and open code, following the R Reproducibility Rules.
 - Placeholder: budget limits and what can be costed.
-- Placeholder: reporting and publication expectations.
+- Placeholder: reporting expectations during the project.
 
 ## Open calls
 
 One page per call, with the details specific to that call.
 
 ::: {.mf-links}
-- [2027 research grants: example topic](calls/2027-research-grants.qmd) [Open]{.mf-tag .open}[Placeholder: up to £X per project · closes DD Month 2027]{.mf-sub}
-- [Small grants for replication studies](calls/replication-small-grants.qmd) [Forthcoming]{.mf-tag}[Placeholder: opens in spring 2027]{.mf-sub}
+- [Example commissioned project: a specified multi-site trial](calls/commissioned-example.qmd) [Commissioned project]{.mf-tag .kind} [Forthcoming]{.mf-tag}[Placeholder: protocol and budget published with the call]{.mf-sub}
+- [2027 topic call: example topic](calls/2027-research-grants.qmd) [Topic call]{.mf-tag .kind} [Open]{.mf-tag .open}[Placeholder: up to £X per project · closes DD Month 2027]{.mf-sub}
+- [Open call for exercise and nutrition science](calls/open-call.qmd) [Open call]{.mf-tag .kind} [Forthcoming]{.mf-tag}[Placeholder: rolling or annual rounds, to be confirmed]{.mf-sub}
 :::
 
-Not ready for a full application? See [Expressions of interest](expressions-of-interest.qmd).
+Think an area needs a call of its own? Tell us through an [expression of interest](expressions-of-interest.qmd).

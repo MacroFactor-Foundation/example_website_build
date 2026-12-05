@@ -3,11 +3,11 @@ title: "Currently awarded / in progress"
 subtitle: "Awards we have made that are still running. Each links to its project page."
 ---
 
-The award is listed here; the research it funds lives under [Projects › Funded](../projects/funded.qmd). Each row links straight to that project page.
+Funding is awarded when PCI RR recommends a project's [Stage 1 Registered Report](registered-reports.qmd). The award is listed here; the research it funds lives under [Projects › Funded](../projects/funded.qmd). Each row links straight to that project page.
 
 ::: {.mf-links}
-- [Example funded project A](../projects/example-funded-project.qmd) [In progress]{.mf-tag}[Awarded from the 2026 research grants call · Placeholder: £X over 24 months · Lead: Placeholder Name, Placeholder University]{.mf-sub}
-- [Example funded project C]{.mf-name} [In progress]{.mf-tag}[Awarded from the 2026 research grants call · Project page to follow]{.mf-sub}
+- [Example funded project A](../projects/example-funded-project.qmd) [Topic call]{.mf-tag .kind} [In progress]{.mf-tag}[2026 topic call · Stage 1 recommended by PCI RR · Placeholder: £X over 24 months · Lead: Placeholder Name, Placeholder University]{.mf-sub}
+- [Example funded project C]{.mf-name} [Commissioned project]{.mf-tag .kind} [In progress]{.mf-tag}[2026 commissioned project · Stage 1 recommended by PCI RR · Project page to follow]{.mf-sub}
 :::
 
 ::: {.mf-related}

@@ -16,7 +16,8 @@ Placeholder. A short summary of what the project found, written for a general au
 ::: {.mf-related}
 Linked pages
 
-- **Funded by** [2025 pilot call award](../funding/completed.qmd), listed under Funding › Completed
+- **Funded by** [2025 open call award](../funding/completed.qmd), listed under Funding › Completed
+- **Registered Report** Stage 1 and Stage 2 recommended by [PCI RR](../funding/registered-reports.qmd)
 - **Listed under** [Projects › Funded](funded.qmd)
 :::
 
@@ -24,15 +25,14 @@ Linked pages
 
 | Stage | Status | Release and DOI |
 |---|---|---|
-| Preregistration | Done | `preregistration-v1.0.0` · 10.5281/zenodo.0000000 (placeholder) |
-| Preprint | Done | `preprint-v1.0.0` · 10.5281/zenodo.0000000 (placeholder) |
-| Publication | Done | `publication-v1.0.0` · 10.5281/zenodo.0000000 (placeholder) |
+| Stage 1 Registered Report | Recommended by PCI RR · funding approved | `preregistration-v1.0.0` · 10.5281/zenodo.0000000 (placeholder) |
+| Stage 2 Registered Report | Recommended by PCI RR | `preprint-v1.0.0` · 10.5281/zenodo.0000000 (placeholder) |
+| Publication | Published in a PCI RR-friendly journal | `publication-v1.0.0` · 10.5281/zenodo.0000000 (placeholder) |
 
 ## Materials
 
-- **Preregistration:** placeholder link
+- **Stage 1 and Stage 2 PCI RR recommendations:** placeholder links
 - **Open data and code:** placeholder link
-- **Preprint:** placeholder link
 - **Journal page:** placeholder link
 
 ## Coverage

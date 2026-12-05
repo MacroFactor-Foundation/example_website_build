@@ -1,15 +1,19 @@
 ---
-title: "Expression of interest: app-based pragmatic trials"
-subtitle: "Topic call page: one per EOI topic, where needed."
+title: "Expressions of interest: app-based pragmatic trials"
+subtitle: "We are asking for expressions of interest in this area to help shape future grant calls."
 ---
 
+::: {.mf-status-row}
 [Open]{.mf-tag .open}
+:::
 
 | | |
 |---|---|
 | **Status** | Open, rolling |
-| **What we want** | Placeholder: short outlines of trial ideas that could run through the MacroFactor app |
-| **Length** | Placeholder: one page |
+| **What we want** | Placeholder: questions that could be answered with pragmatic trials run through the MacroFactor app |
+| **Focus** | Substantive, methods or meta-science |
+| **Length** | Placeholder: around one page |
+| **Could lead to** | A commissioned project or a topic call |
 
 ## Background
 
@@ -18,8 +22,11 @@ Placeholder. Why the Foundation is interested in pragmatic trials run through th
 ## What to send
 
 - Placeholder: the question and why it matters
-- Placeholder: the intervention and comparison
+- Placeholder: why it suits an app-based pragmatic trial
 - Placeholder: the outcomes the app could measure
+- Placeholder: the kind of call you think would fund it best
+
+This is not an application for funding. Any call that comes out of it will be published under [Grants](../grants.qmd), and applications will go through [PCI RR](../registered-reports.qmd) as usual.
 
 [Submit an expression of interest]{.mf-btn .disabled}
 
