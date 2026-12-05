@@ -1,0 +1,60 @@
+# Render the Quarto site and deploy it to GitHub Pages.
+#
+# The site needs only Quarto: no page executes code.
+#
+# - Push to main: render and deploy, so the preview always matches main.
+# - Pull requests: render only, as a check.
+# - Manual run (workflow_dispatch): render and deploy the chosen ref.
+#
+# Requires GitHub Pages with "Source: GitHub Actions" (Settings > Pages).
+
+name: Deploy site
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages-${{ github.ref }}
+  cancel-in-progress: false
+
+env:
+  QUARTO_VERSION: 1.11.9
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: quarto-dev/quarto-actions/setup@v2
+        with:
+          version: ${{ env.QUARTO_VERSION }}
+
+      - name: Render site
+        run: quarto render
+
+      - name: Upload Pages artifact
+        if: github.event_name != 'pull_request'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    if: github.event_name != 'pull_request'
+    needs: build
+    runs-on: ubuntu-24.04
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

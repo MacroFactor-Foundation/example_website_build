@@ -4,6 +4,9 @@ A clickable, structural preview of the proposed MacroFactor Foundation website,
 built with Quarto. It mocks up the page structure in the *Foundation site structure*
 proposal (draft, 24 November 2026) so colleagues can click through it.
 
+**Live preview:** <https://macrofactor-foundation.github.io/example_website_build/>
+(redeployed by GitHub Actions on every push to `main`).
+
 **This is not the production site.** The live site will be WordPress, with project
 sites and database explorers as Quarto sites on GitHub Pages. All page content here
 is placeholder text.

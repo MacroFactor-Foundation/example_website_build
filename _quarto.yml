@@ -16,6 +16,8 @@ lang: en-GB
 website:
   title: "MacroFactor Foundation"
   description: "Structural preview of the proposed MacroFactor Foundation website."
+  site-url: https://macrofactor-foundation.github.io/example_website_build/
+  repo-url: https://github.com/MacroFactor-Foundation/example_website_build
   favicon: assets/logos/favicon.png
   page-navigation: false
   search: true
