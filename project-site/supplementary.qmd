@@ -1,0 +1,9 @@
+---
+title: "Supplementary materials"
+subtitle: "Everything needed to check and reproduce the work."
+---
+
+- Placeholder: full search strategy and screening records
+- Placeholder: data dictionary for the pinned data release
+- Placeholder: analysis code and session information
+- Placeholder: deviations from the preregistration

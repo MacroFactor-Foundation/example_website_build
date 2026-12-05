@@ -1,0 +1,52 @@
+---
+title: "Site map"
+subtitle: "Every page in this preview, and where it would live in the real build."
+platform: none
+toc: false
+---
+
+::: {.mf-legend}
+[[]{.mf-swatch .wp}WordPress page]{} [[]{.mf-swatch .qd}Quarto subdomain (GitHub Pages)]{} [[]{.mf-swatch .ot}Other (GitHub, Zenodo)]{}
+:::
+
+The structure follows the proposal *Foundation site structure* (draft, 24 November 2026). Each item below is a WordPress page unless marked otherwise.
+
+::: {.mf-sitemap}
+- **[Home](index.qmd)**
+- **Funding**
+  - [Grants / accepting applications](funding/grants.qmd)
+    - [2027 research grants: example topic](funding/calls/2027-research-grants.qmd) [Open]{.mf-tag .open}, a call page
+    - [Small grants for replication studies](funding/calls/replication-small-grants.qmd) [Forthcoming]{.mf-tag}, a call page
+  - [Expressions of interest](funding/expressions-of-interest.qmd)
+    - [App-based pragmatic trials](funding/calls/eoi-pragmatic-trials.qmd) [Open]{.mf-tag .open}, a topic call page
+  - [Currently awarded / in progress](funding/awarded.qmd), each award linking to its project page
+  - [Completed](funding/completed.qmd), each award linking to its project page
+- **Projects**
+  - [Foundation led](projects/foundation-led.qmd)
+    - [SESOI elicitation](projects/sesoi-elicitation.qmd) [In progress]{.mf-tag}
+    - [GRADE for exercise and nutrition evidence](projects/grade.qmd) [In progress]{.mf-tag}
+  - [Funded](projects/funded.qmd)
+    - [Example funded project A](projects/example-funded-project.qmd) [In progress]{.mf-tag}, also listed under Evidence syntheses
+    - [Example funded project B](projects/example-completed-project.qmd) [Completed]{.mf-tag}
+  - [Evidence syntheses](projects/evidence-syntheses.qmd)
+    - [Meta-science of resistance training research](projects/rt-meta-science.qmd) [Forthcoming]{.mf-tag}
+  - [Other](projects/other.qmd), placeholder
+  - [[]{.mf-swatch .qd}Project site](project-site/index.qmd), one per project, built from its repo
+    - [Manuscript](project-site/index.qmd) · [Lay article](project-site/lay-article.qmd) · [Outcome pages](project-site/outcomes.qmd) · [Secondary analyses](project-site/secondary-analyses.qmd) · [Supplementary materials](project-site/supplementary.qmd)
+- **Databases**
+  - [Resistance training](databases/resistance-training.qmd) [v1.0]{.mf-tag .rel}
+    - [[]{.mf-swatch .qd}Database explorer ↗](https://macrofactor-foundation.github.io/example_database_hub/), one per released database (the live example hub)
+  - [Resting energy expenditure](databases/resting-energy-expenditure.qmd) [In progress]{.mf-tag}
+  - [Protein intake](databases/protein-intake.qmd) [In progress]{.mf-tag}
+  - [Blood pressure](databases/blood-pressure.qmd) [In progress]{.mf-tag}, to confirm
+- **Resources**
+  - [Investigator resources](resources/investigator.qmd), to be scoped
+  - [Interpretation resources](resources/interpretation.qmd), to be scoped
+  - [Blog](resources/blog/index.qmd)
+- **[About](about.qmd)**
+:::
+
+## Behind the pages
+
+- [[]{.mf-swatch .ot}]{} **GitHub:** a project repo for each project, which builds its project site and pins one data release, and a data hub repo for each database, which tags each data release and deploys its explorer.
+- [[]{.mf-swatch .ot}]{} **Zenodo:** a DOI for every project stage release (preregistration, preprint, publication) and every data release.

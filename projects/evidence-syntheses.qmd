@@ -1,0 +1,25 @@
+---
+title: "Evidence syntheses"
+subtitle: "Projects that answer substantive or methodological questions using one of our databases, including meta-science."
+---
+
+Each project page links to the database it came from.
+
+## Resistance training database
+
+::: {.mf-links}
+- [Example funded project A](example-funded-project.qmd) [In progress]{.mf-tag}[Also listed under Funded: one page, listed in both places]{.mf-sub}
+- [Meta-science of resistance training research](rt-meta-science.qmd) [Forthcoming]{.mf-tag}[Methodological questions about the literature itself]{.mf-sub}
+:::
+
+## Resting energy expenditure database
+
+::: {.mf-links}
+- [Example: predictive equations for resting energy expenditure]{.mf-name} [Forthcoming]{.mf-tag}[Placeholder: planned once the database is released]{.mf-sub}
+:::
+
+::: {.mf-related}
+Related
+
+- **The databases** [Databases](../databases/resistance-training.qmd)
+:::

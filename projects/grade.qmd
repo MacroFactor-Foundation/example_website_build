@@ -1,0 +1,33 @@
+---
+title: "GRADE for exercise and nutrition evidence"
+subtitle: "Placeholder: methods work on rating the certainty of evidence."
+---
+
+::: {.mf-status-row}
+[In progress]{.mf-tag} [Foundation led]{.mf-tag}
+:::
+
+## Overview
+
+Placeholder. A short description of the methodological question and how the work will be used across the Foundation's evidence syntheses.
+
+[Open the full project site](../project-site/index.qmd){.mf-btn}
+
+::: {.mf-related}
+Linked pages
+
+- **Funding** Foundation funded, so no award page
+- **Listed under** [Projects › Foundation led](foundation-led.qmd)
+- **Applies to** [Evidence syntheses](evidence-syntheses.qmd)
+:::
+
+## Status
+
+| Stage | Status | Release and DOI |
+|---|---|---|
+| Protocol | In progress | Not yet released |
+| Preprint | Not started | Not yet released |
+
+## Materials
+
+- Placeholder

@@ -1,0 +1,10 @@
+---
+title: "Outcome pages"
+subtitle: "For some projects: one page per outcome."
+---
+
+::: {.mf-links}
+- [Outcome 1: placeholder (e.g. muscle size)]{.mf-name}[Placeholder: results, forest plot and sensitivity analyses for this outcome]{.mf-sub}
+- [Outcome 2: placeholder (e.g. strength)]{.mf-name}[Placeholder]{.mf-sub}
+- [Outcome 3: placeholder]{.mf-name}[Placeholder]{.mf-sub}
+:::

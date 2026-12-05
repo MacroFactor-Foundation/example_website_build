@@ -1,0 +1,6 @@
+---
+title: "Lay article"
+subtitle: "The project explained for a general audience."
+---
+
+Placeholder. A plain-language article on what the project asked, what it found and what it means in practice.

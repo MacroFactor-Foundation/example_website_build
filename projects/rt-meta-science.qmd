@@ -1,0 +1,25 @@
+---
+title: "Meta-science of resistance training research"
+subtitle: "Placeholder: methodological questions about the resistance training literature, answered with our database."
+---
+
+::: {.mf-status-row}
+[Forthcoming]{.mf-tag} [Evidence synthesis]{.mf-tag}
+:::
+
+## Overview
+
+Placeholder. Examples of the questions this work could ask, such as reporting completeness, sample sizes and effect size distributions across the literature.
+
+[Project site not yet available]{.mf-btn .disabled}
+
+::: {.mf-related}
+Linked pages
+
+- **Built on** [Resistance training database](../databases/resistance-training.qmd) [v1.0]{.mf-tag .rel}
+- **Listed under** [Projects › Evidence syntheses](evidence-syntheses.qmd)
+:::
+
+## Status
+
+Planned. A preregistration will be released here first.

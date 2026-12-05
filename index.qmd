@@ -1,0 +1,71 @@
+---
+pagetitle: "MacroFactor Foundation"
+toc: false
+---
+
+::: {.mf-hero}
+# Open, rigorous evidence for nutrition and exercise science
+
+Placeholder mission line. The Foundation funds research, runs its own projects and maintains living databases that anyone can use.
+
+[Apply for funding](funding/grants.qmd){.mf-btn} [Explore our databases](databases/resistance-training.qmd){.mf-btn .outline}
+:::
+
+::: {.mf-notice}
+Structural preview
+
+This site is a clickable mock-up of the structure proposed in *Foundation site structure*. Page content is placeholder text. Every page shows a strip saying whether, in the real build, it would be a WordPress page or a Quarto site. See the [site map](sitemap.qmd) for every page at once.
+:::
+
+## Four sections, plus About
+
+::: {.mf-cards}
+::: {.mf-card}
+### Funding
+How our funding works: open calls, expressions of interest and the awards we have made.
+
+- [Grants / accepting applications](funding/grants.qmd)
+- [Expressions of interest](funding/expressions-of-interest.qmd)
+- [Currently awarded / in progress](funding/awarded.qmd)
+- [Completed](funding/completed.qmd)
+:::
+
+::: {.mf-card}
+### Projects
+The research itself: our own work, funded work and syntheses built on our databases.
+
+- [Foundation led](projects/foundation-led.qmd)
+- [Funded](projects/funded.qmd)
+- [Evidence syntheses](projects/evidence-syntheses.qmd)
+- [Other](projects/other.qmd)
+:::
+
+::: {.mf-card}
+### Databases
+Living databases, each with an overview page and, once released, an explorer.
+
+- [Resistance training](databases/resistance-training.qmd) [v1.0]{.mf-tag .rel}
+- [Resting energy expenditure](databases/resting-energy-expenditure.qmd) [In progress]{.mf-tag}
+- [Protein intake](databases/protein-intake.qmd) [In progress]{.mf-tag}
+- [Blood pressure](databases/blood-pressure.qmd) [In progress]{.mf-tag}
+:::
+
+::: {.mf-card}
+### Resources
+Guidance for investigators and for people interpreting research, plus the blog.
+
+- [Investigator resources](resources/investigator.qmd)
+- [Interpretation resources](resources/interpretation.qmd)
+- [Blog](resources/blog/index.qmd)
+:::
+:::
+
+## How pages connect
+
+Each project and each database has a short **overview page** here (WordPress in the live site), which links out to its full **technical home** on the Quarto subdomain. Pages in different sections link to each other rather than nesting: an award links to the project it funds, and a database links to the projects built on it.
+
+::: {.mf-links}
+- [Example: a database overview page](databases/resistance-training.qmd) [v1.0]{.mf-tag .rel}[Links out to the live example database explorer]{.mf-sub}
+- [Example: a project overview page](projects/example-funded-project.qmd) [In progress]{.mf-tag}[Linked to its award under Funding and the database it is built on]{.mf-sub}
+- [Example: a project site on the Quarto subdomain](project-site/index.qmd)[Manuscript, lay article, outcome pages and supplementary material]{.mf-sub}
+:::

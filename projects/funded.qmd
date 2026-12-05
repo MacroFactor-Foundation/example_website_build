@@ -1,0 +1,25 @@
+---
+title: "Funded"
+subtitle: "Current and completed projects funded by the Foundation."
+---
+
+Each project page links back to its award under Funding.
+
+## Current
+
+::: {.mf-links}
+- [Example funded project A](example-funded-project.qmd) [In progress]{.mf-tag}[Built on the resistance training database, so it is also listed under Evidence syntheses]{.mf-sub}
+- [Example funded project C]{.mf-name} [In progress]{.mf-tag}[Project page to follow]{.mf-sub}
+:::
+
+## Completed
+
+::: {.mf-links}
+- [Example funded project B](example-completed-project.qmd) [Completed]{.mf-tag}[Original empirical study, published 2026]{.mf-sub}
+:::
+
+::: {.mf-related}
+Related
+
+- **The awards** [Currently awarded / in progress](../funding/awarded.qmd) · [Completed](../funding/completed.qmd)
+:::

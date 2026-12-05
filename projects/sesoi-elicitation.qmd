@@ -1,0 +1,39 @@
+---
+title: "SESOI elicitation"
+subtitle: "Placeholder: eliciting smallest effect sizes of interest from coaches, clinicians, researchers and the public."
+---
+
+::: {.mf-status-row}
+[In progress]{.mf-tag} [Foundation led]{.mf-tag}
+:::
+
+## Overview
+
+Placeholder. What a smallest effect size of interest (SESOI) is, why the Foundation is eliciting them, and how the results will be used, for example in interpreting results from our databases.
+
+[Open the full project site](../project-site/index.qmd){.mf-btn}
+
+::: {.mf-related}
+Linked pages
+
+- **Funding** Foundation funded, so no award page
+- **Listed under** [Projects › Foundation led](foundation-led.qmd)
+- **Used by** [Interpretation resources](../resources/interpretation.qmd) (placeholder)
+:::
+
+## Status
+
+| Stage | Status | Release and DOI |
+|---|---|---|
+| Preregistration | In progress | Not yet released |
+| Preprint | Not started | Not yet released |
+| Publication | Not started | Not yet released |
+
+## Materials
+
+- **Preregistration:** to follow
+- **Item bank and survey materials:** to follow
+
+## Coverage
+
+- None yet

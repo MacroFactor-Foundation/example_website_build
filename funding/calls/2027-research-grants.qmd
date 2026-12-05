@@ -1,0 +1,41 @@
+---
+title: "2027 research grants: example topic"
+subtitle: "Call page: one per open grant call, with the details specific to that call."
+---
+
+[Open]{.mf-tag .open}
+
+| | |
+|---|---|
+| **Status** | Open |
+| **Funding available** | Placeholder: up to £X per project, £Y in total |
+| **Duration** | Placeholder: up to 24 months |
+| **Deadline** | Placeholder: DD Month 2027, 17:00 UK time |
+| **Decisions by** | Placeholder: Month 2027 |
+
+## What this call is for
+
+Placeholder. Two or three paragraphs on the questions this call wants answered and why they matter.
+
+## Who can apply
+
+Placeholder. Eligibility specific to this call, on top of the [general requirements](../grants.qmd#general-requirements).
+
+## How to apply
+
+Placeholder. What the application includes, and a link to the form.
+
+[Start an application]{.mf-btn .disabled}
+
+## Assessment criteria
+
+- Placeholder criterion one
+- Placeholder criterion two
+- Placeholder criterion three
+
+::: {.mf-related}
+Related
+
+- **Back to** [Grants / accepting applications](../grants.qmd)
+- **Awards from past calls** [Currently awarded / in progress](../awarded.qmd)
+:::

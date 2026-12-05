@@ -1,0 +1,38 @@
+---
+title: "Protein intake database"
+subtitle: "Placeholder: a living database of studies on protein intake."
+---
+
+::: {.mf-status-row}
+[In progress]{.mf-tag}
+:::
+
+## Overview
+
+Placeholder. What the database will cover and why.
+
+[Explorer available once released]{.mf-btn .disabled}
+
+## Preview
+
+::: {.mf-stats}
+::: {.mf-stat}
+[—]{.mf-stat-value}[Records screened]{.mf-stat-label}
+:::
+::: {.mf-stat}
+[—]{.mf-stat-value}[Studies included so far]{.mf-stat-label}
+:::
+::: {.mf-stat}
+[—]{.mf-stat-value}[Planned first release]{.mf-stat-label}
+:::
+:::
+
+Placeholder. What the first release will contain.
+
+## Projects that will use it
+
+None listed yet.
+
+## How to cite
+
+Not yet released. A DOI will be minted for the first data release.

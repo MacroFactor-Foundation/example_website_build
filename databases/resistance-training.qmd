@@ -1,0 +1,41 @@
+---
+title: "Resistance training database"
+subtitle: "Placeholder: a living database of resistance training studies and their outcomes."
+---
+
+::: {.mf-status-row}
+[v1.0]{.mf-tag .rel} [Released]{.mf-tag}
+:::
+
+## Overview
+
+Placeholder. What the database covers, how studies are found and coded, and who it is for. This page is the overview; the database explorer is the technical home, rebuilt from the data hub repo for each release.
+
+[Open the database explorer ↗](https://macrofactor-foundation.github.io/example_database_hub/){.mf-btn target="_blank"}
+
+::: {.mf-notice}
+In this preview
+
+The button above opens the *Example Database Hub*, a working database explorer built on synthetic data. It stands in for the real resistance training explorer.
+:::
+
+## Current version
+
+| Version | Released | What changed | Tag and DOI |
+|---|---|---|---|
+| **v1.0.0** | Placeholder date | First public release | `data-v1.0.0` · 10.5281/zenodo.0000000 (placeholder) |
+
+A major version is a breaking schema change, a minor version adds studies or columns, and a patch corrects existing values. Each release gets its own DOI on Zenodo.
+
+## Projects that use it
+
+::: {.mf-links}
+- [Example funded project A](../projects/example-funded-project.qmd) [In progress]{.mf-tag}[Pinned to data-v1.0.0]{.mf-sub}
+- [Meta-science of resistance training research](../projects/rt-meta-science.qmd) [Forthcoming]{.mf-tag}
+:::
+
+## How to cite
+
+Placeholder Author, Placeholder Author (2026). *Resistance training database* (Version 1.0.0) [Data set]. MacroFactor Foundation. https://doi.org/10.5281/zenodo.0000000
+
+Cite the specific version you used, so your results can always be reproduced.

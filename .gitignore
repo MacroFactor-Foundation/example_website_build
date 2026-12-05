@@ -1,0 +1,16 @@
+# Quarto: rendered site and caches
+_site/
+.quarto/
+*_files/
+/.luarc.json
+
+# Local configuration
+.claude/settings.local.json
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+/.quarto/
+**/*.quarto_ipynb

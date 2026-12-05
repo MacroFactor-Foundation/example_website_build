@@ -1,0 +1,42 @@
+---
+title: "Example funded project A"
+subtitle: "Manuscript-style page"
+author: "Placeholder Name, Placeholder Name, Placeholder Name"
+date: 2026-11-01
+---
+
+::: {.mf-notice}
+Example project site
+
+These pages stand in for a project's own Quarto site. In the live build, each project has one, at its own address on the Quarto subdomain, with its own navigation (shown here as the sidebar). The WordPress project page links out to it.
+:::
+
+## Abstract
+
+Placeholder abstract.
+
+## Introduction
+
+Placeholder.
+
+## Methods
+
+Placeholder. Data: [Resistance training database](../databases/resistance-training.qmd), pinned to release `data-v1.0.0` so the results never change underneath the project.
+
+## Results
+
+Placeholder. Figures and tables would be rendered from the project repo's code.
+
+## Discussion
+
+Placeholder.
+
+## Releases
+
+| Stage | Tag | DOI |
+|---|---|---|
+| Preregistration | `preregistration-v1.0.0` | 10.5281/zenodo.0000000 (placeholder) |
+| Preprint | `preprint-v1.0.0` | To follow |
+| Publication | `publication-v1.0.0` | To follow |
+
+[← Back to the project overview page](../projects/example-funded-project.qmd){.mf-btn .outline}

@@ -1,0 +1,8 @@
+---
+title: "Placeholder post: our next funding call"
+description: "An example blog post announcing a funding call."
+date: 2026-10-02
+author: "Placeholder Name"
+---
+
+Placeholder blog post. It announces the call and links to its [call page](../../../funding/calls/2027-research-grants.qmd).

@@ -1,0 +1,12 @@
+---
+title: "Interpretation resources"
+subtitle: "Help for coaches, clinicians and the public in reading research. Contents to be scoped."
+---
+
+::: {.mf-tbd}
+**To be scoped.** What goes here is an open question. Possible contents, as placeholders only:
+
+- Plain-language guides to effect sizes and uncertainty
+- Smallest effect sizes of interest, from the [SESOI elicitation](../projects/sesoi-elicitation.qmd) project
+- A glossary of common terms
+:::

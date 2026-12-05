@@ -1,0 +1,26 @@
+---
+title: "Blood pressure database"
+subtitle: "Placeholder: a living database of studies on blood pressure."
+---
+
+::: {.mf-status-row}
+[In progress]{.mf-tag}
+:::
+
+::: {.mf-tbd}
+**To confirm.** Open question: list this database now as in progress, or wait until it is further along?
+:::
+
+## Overview
+
+Placeholder. What the database will cover and why.
+
+[Explorer available once released]{.mf-btn .disabled}
+
+## Preview
+
+Placeholder. Progress figures would go here, as on the other in-progress databases.
+
+## How to cite
+
+Not yet released.

@@ -1,0 +1,46 @@
+---
+title: "Example funded project A"
+subtitle: "Placeholder: a funded evidence synthesis built on the resistance training database."
+---
+
+::: {.mf-status-row}
+[In progress]{.mf-tag} [Funded]{.mf-tag} [Evidence synthesis]{.mf-tag}
+:::
+
+## Overview
+
+Placeholder. Two or three plain-language sentences on the question, why it matters and what the project will do. This page is the short overview most visitors read; the full technical record is on the project site.
+
+[Open the full project site](../project-site/index.qmd){.mf-btn}
+
+::: {.mf-related}
+Linked pages
+
+- **Funded by** [2026 research grants award](../funding/awarded.qmd), listed under Funding › Currently awarded
+- **Built on** [Resistance training database](../databases/resistance-training.qmd) [v1.0]{.mf-tag .rel}, pinned to data release `data-v1.0.0`
+- **Listed under** [Projects › Funded](funded.qmd) and [Projects › Evidence syntheses](evidence-syntheses.qmd)
+:::
+
+## Status
+
+| Stage | Status | Release and DOI |
+|---|---|---|
+| Preregistration | Done | `preregistration-v1.0.0` · 10.5281/zenodo.0000000 (placeholder) |
+| Preprint | In progress | Not yet released |
+| Publication | Not started | Not yet released |
+
+## Materials
+
+- **Preregistration:** placeholder link
+- **Open data and code:** the project repo (placeholder link)
+- **Preprint:** to follow
+- **Journal page:** to follow
+
+## Coverage
+
+- Placeholder: podcast episode discussing the project
+- Placeholder: press or blog coverage
+
+## Team
+
+Placeholder Name (lead, Placeholder University) · Placeholder Name · Placeholder Name

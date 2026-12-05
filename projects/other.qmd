@@ -1,0 +1,12 @@
+---
+title: "Other"
+subtitle: "A placeholder for now."
+---
+
+::: {.mf-tbd}
+**To decide.** This list could hold projects led by other groups that use our open datasets or databases. Open question: do we list them, and if so, on what criteria?
+:::
+
+::: {.mf-links}
+- [Example: an external group's analysis of the resistance training database]{.mf-name} [Placeholder]{.mf-tag}[Would link to the group's own paper or site, and to the database it uses]{.mf-sub}
+:::

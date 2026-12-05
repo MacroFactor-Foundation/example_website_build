@@ -1,0 +1,109 @@
+# Structural preview of the MacroFactor Foundation website.
+#
+# The live site will be WordPress; project sites and database explorers will be
+# Quarto sites on GitHub Pages. This Quarto build mocks up the WordPress pages so
+# colleagues can click through the proposed structure ("Foundation site structure").
+#
+# Preview locally:  quarto preview
+# Render:           quarto render        (output: _site/, ignored by Git)
+
+project:
+  type: website
+  output-dir: _site
+
+lang: en-GB
+
+website:
+  title: "MacroFactor Foundation"
+  description: "Structural preview of the proposed MacroFactor Foundation website."
+  favicon: assets/logos/favicon.png
+  page-navigation: false
+  search: true
+  navbar:
+    logo: assets/logos/wordmark-black.png
+    logo-alt: "MacroFactor Foundation"
+    title: false
+    left:
+      - text: Funding
+        menu:
+          - text: Grants / accepting applications
+            href: funding/grants.qmd
+          - text: Expressions of interest
+            href: funding/expressions-of-interest.qmd
+          - text: Currently awarded / in progress
+            href: funding/awarded.qmd
+          - text: Completed
+            href: funding/completed.qmd
+      - text: Projects
+        menu:
+          - text: Foundation led
+            href: projects/foundation-led.qmd
+          - text: Funded
+            href: projects/funded.qmd
+          - text: Evidence syntheses
+            href: projects/evidence-syntheses.qmd
+          - text: Other
+            href: projects/other.qmd
+      - text: Databases
+        menu:
+          - text: "Resistance training · v1.0"
+            href: databases/resistance-training.qmd
+          - text: "Resting energy expenditure · in progress"
+            href: databases/resting-energy-expenditure.qmd
+          - text: "Protein intake · in progress"
+            href: databases/protein-intake.qmd
+          - text: "Blood pressure · in progress"
+            href: databases/blood-pressure.qmd
+      - text: Resources
+        menu:
+          - text: Investigator resources
+            href: resources/investigator.qmd
+          - text: Interpretation resources
+            href: resources/interpretation.qmd
+          - text: Blog
+            href: resources/blog/index.qmd
+      - text: About
+        href: about.qmd
+    right:
+      - text: Site map
+        href: sitemap.qmd
+
+  # Only the mock project site gets a sidebar: it stands in for a separate
+  # Quarto site with its own navigation.
+  sidebar:
+    - id: project-site
+      title: "Example project site"
+      style: floating
+      contents:
+        - href: project-site/index.qmd
+          text: Manuscript
+        - href: project-site/lay-article.qmd
+          text: Lay article
+        - href: project-site/outcomes.qmd
+          text: Outcome pages
+        - href: project-site/secondary-analyses.qmd
+          text: Secondary analyses
+        - href: project-site/supplementary.qmd
+          text: Supplementary materials
+
+  page-footer:
+    left: |
+      ![](/assets/logos/wordmark-white.png){.mf-footer-logo fig-alt="MacroFactor Foundation"}
+
+      Structural preview only. All content is placeholder text.
+    right: |
+      [Funding](/funding/grants.qmd) · [Projects](/projects/foundation-led.qmd) ·
+      [Databases](/databases/resistance-training.qmd) · [Resources](/resources/investigator.qmd) ·
+      [About](/about.qmd) · [Site map](/sitemap.qmd)
+
+      © 2026 MacroFactor Foundation
+
+format:
+  html:
+    theme: [cosmo, theme/macrofactor.scss]
+    toc: true
+    toc-depth: 2
+    smooth-scroll: true
+    anchor-sections: false
+    filters:
+      - filters/platform-banner.lua

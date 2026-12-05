@@ -1,0 +1,23 @@
+---
+title: "About"
+subtitle: "Our mission and the pursuits behind it."
+---
+
+## Our mission
+
+Placeholder, as on the current site: one or two paragraphs on why the Foundation exists.
+
+## What we do
+
+- **Fund research.** See [Funding](funding/grants.qmd).
+- **Run our own projects.** See [Projects › Foundation led](projects/foundation-led.qmd).
+- **Maintain living databases.** See [Databases](databases/resistance-training.qmd).
+- **Share what we learn.** See [Resources](resources/investigator.qmd).
+
+## People
+
+Placeholder: team, board and advisers.
+
+## Contact
+
+Placeholder contact details.

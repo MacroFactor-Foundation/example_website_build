@@ -1,0 +1,24 @@
+---
+title: "Small grants for replication studies"
+subtitle: "Call page for a forthcoming call."
+---
+
+[Forthcoming]{.mf-tag}
+
+| | |
+|---|---|
+| **Status** | Forthcoming |
+| **Expected to open** | Placeholder: spring 2027 |
+| **Funding available** | Placeholder |
+
+## What this call will be for
+
+Placeholder. A short description so visitors can plan ahead, even before the call opens.
+
+[Applications not yet open]{.mf-btn .disabled}
+
+::: {.mf-related}
+Related
+
+- **Back to** [Grants / accepting applications](../grants.qmd)
+:::

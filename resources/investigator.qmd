@@ -1,0 +1,13 @@
+---
+title: "Investigator resources"
+subtitle: "Guidance and tools for researchers. Contents to be scoped."
+---
+
+::: {.mf-tbd}
+**To be scoped.** What goes here is an open question. Possible contents, as placeholders only:
+
+- Preregistration and reporting templates
+- The R Reproducibility Rules for project repos
+- The Living Database Playbook for data hub repos
+- Guidance on using our databases in your own work
+:::

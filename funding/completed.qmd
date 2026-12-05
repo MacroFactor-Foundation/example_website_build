@@ -1,0 +1,15 @@
+---
+title: "Completed"
+subtitle: "Awards whose funded work has finished. Each links to its project page."
+---
+
+::: {.mf-links}
+- [Example funded project B](../projects/example-completed-project.qmd) [Completed]{.mf-tag}[Awarded from the 2025 pilot call · Placeholder: £X over 12 months · Published 2026]{.mf-sub}
+:::
+
+::: {.mf-related}
+Related
+
+- **Running awards** [Currently awarded / in progress](awarded.qmd)
+- **All funded projects** [Projects › Funded](../projects/funded.qmd)
+:::

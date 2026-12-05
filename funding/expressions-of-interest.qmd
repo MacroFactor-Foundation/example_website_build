@@ -1,0 +1,29 @@
+---
+title: "Expressions of interest"
+subtitle: "Tell us about an idea before it becomes a full application, or respond to a topic call."
+---
+
+## How to submit an expression of interest
+
+Placeholder. Describe what an expression of interest (EOI) is for, what to include and what happens after one is submitted.
+
+::: {.mf-steps}
+1. **Write a short outline** (placeholder: one page covering the question, approach and team).
+2. **Submit it** through the EOI form (placeholder link).
+3. **Hear back** within a stated time. Promising ideas may be invited to a full application under [Grants](grants.qmd).
+:::
+
+## Calls on specific topics
+
+Where we want ideas on a particular question, the call gets its own page.
+
+::: {.mf-links}
+- [App-based pragmatic trials](calls/eoi-pragmatic-trials.qmd) [Open]{.mf-tag .open}[Placeholder: ideas for trials run through the MacroFactor app]{.mf-sub}
+- [Uses of the resistance training database]{.mf-name} [Forthcoming]{.mf-tag}[Placeholder: topic call to be announced]{.mf-sub}
+:::
+
+::: {.mf-related}
+Related
+
+- **Full applications** [Grants / accepting applications](grants.qmd)
+:::

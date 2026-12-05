@@ -1,0 +1,41 @@
+---
+title: "Example funded project B"
+subtitle: "Placeholder: a completed funded study."
+---
+
+::: {.mf-status-row}
+[Completed]{.mf-tag} [Funded]{.mf-tag}
+:::
+
+## Overview
+
+Placeholder. A short summary of what the project found, written for a general audience, with a link to the full technical record.
+
+[Open the full project site](../project-site/index.qmd){.mf-btn}
+
+::: {.mf-related}
+Linked pages
+
+- **Funded by** [2025 pilot call award](../funding/completed.qmd), listed under Funding › Completed
+- **Listed under** [Projects › Funded](funded.qmd)
+:::
+
+## Status
+
+| Stage | Status | Release and DOI |
+|---|---|---|
+| Preregistration | Done | `preregistration-v1.0.0` · 10.5281/zenodo.0000000 (placeholder) |
+| Preprint | Done | `preprint-v1.0.0` · 10.5281/zenodo.0000000 (placeholder) |
+| Publication | Done | `publication-v1.0.0` · 10.5281/zenodo.0000000 (placeholder) |
+
+## Materials
+
+- **Preregistration:** placeholder link
+- **Open data and code:** placeholder link
+- **Preprint:** placeholder link
+- **Journal page:** placeholder link
+
+## Coverage
+
+- Placeholder: podcast episode
+- Placeholder: news article

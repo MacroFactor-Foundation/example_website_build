@@ -1,0 +1,8 @@
+---
+title: "Placeholder post: the resistance training database reaches v1.0"
+description: "An example blog post announcing a database release."
+date: 2026-11-20
+author: "Placeholder Name"
+---
+
+Placeholder blog post. It announces the release and links to the [database page](../../../databases/resistance-training.qmd).

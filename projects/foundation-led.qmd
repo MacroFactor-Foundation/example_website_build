@@ -1,0 +1,16 @@
+---
+title: "Foundation led"
+subtitle: "Projects we lead ourselves: original empirical work and methods work that doesn't come from one of our databases."
+---
+
+::: {.mf-links}
+- [SESOI elicitation](sesoi-elicitation.qmd) [In progress]{.mf-tag}[Original empirical work: eliciting smallest effect sizes of interest]{.mf-sub}
+- [GRADE for exercise and nutrition evidence](grade.qmd) [In progress]{.mf-tag}[Methods work on rating the certainty of evidence]{.mf-sub}
+- [App-based pragmatic trials]{.mf-name} [Forthcoming]{.mf-tag}[Later: trials run through the MacroFactor app]{.mf-sub}
+:::
+
+::: {.mf-related}
+Related
+
+- **Ideas for trials** [Expression of interest: app-based pragmatic trials](../funding/calls/eoi-pragmatic-trials.qmd)
+:::

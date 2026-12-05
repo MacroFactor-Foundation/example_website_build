@@ -1,0 +1,40 @@
+---
+title: "Resting energy expenditure database"
+subtitle: "Placeholder: a living database of resting energy expenditure measurements."
+---
+
+::: {.mf-status-row}
+[In progress]{.mf-tag}
+:::
+
+## Overview
+
+Placeholder. What the database will cover and why. Because this overview page doesn't need a finished explorer, in-progress databases can sit in the same list as released ones and give visitors a preview.
+
+[Explorer available once released]{.mf-btn .disabled}
+
+## Preview
+
+::: {.mf-stats}
+::: {.mf-stat}
+[—]{.mf-stat-value}[Records screened]{.mf-stat-label}
+:::
+::: {.mf-stat}
+[—]{.mf-stat-value}[Studies included so far]{.mf-stat-label}
+:::
+::: {.mf-stat}
+[—]{.mf-stat-value}[Planned first release]{.mf-stat-label}
+:::
+:::
+
+Placeholder. What the first release will contain, for example measurement methods, participant characteristics and predictive equations.
+
+## Projects that will use it
+
+::: {.mf-links}
+- [Example: predictive equations for resting energy expenditure]{.mf-name} [Forthcoming]{.mf-tag}
+:::
+
+## How to cite
+
+Not yet released. A DOI will be minted for the first data release.

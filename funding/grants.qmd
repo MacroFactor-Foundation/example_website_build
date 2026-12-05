@@ -1,0 +1,33 @@
+---
+title: "Grants / accepting applications"
+subtitle: "How our grant process works, and the calls that are open now."
+---
+
+## How the grant process works
+
+Placeholder. A short description of what the Foundation funds, who can apply and how decisions are made.
+
+::: {.mf-steps}
+1. **Check the open calls** below, and read the call page for the details specific to that call.
+2. **Submit an application** through the form linked from the call page, before its deadline.
+3. **Review.** Applications are assessed against the published criteria by a panel (placeholder detail).
+4. **Decision and award.** Successful projects are listed under [Currently awarded / in progress](awarded.qmd) and get a project page under [Projects › Funded](../projects/funded.qmd).
+:::
+
+## General requirements
+
+- Placeholder: eligibility (who can apply, and from where).
+- Placeholder: open science requirements, such as preregistration, open data and open code, following the R Reproducibility Rules.
+- Placeholder: budget limits and what can be costed.
+- Placeholder: reporting and publication expectations.
+
+## Open calls
+
+One page per call, with the details specific to that call.
+
+::: {.mf-links}
+- [2027 research grants: example topic](calls/2027-research-grants.qmd) [Open]{.mf-tag .open}[Placeholder: up to £X per project · closes DD Month 2027]{.mf-sub}
+- [Small grants for replication studies](calls/replication-small-grants.qmd) [Forthcoming]{.mf-tag}[Placeholder: opens in spring 2027]{.mf-sub}
+:::
+
+Not ready for a full application? See [Expressions of interest](expressions-of-interest.qmd).

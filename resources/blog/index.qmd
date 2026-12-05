@@ -1,0 +1,11 @@
+---
+title: "Blog"
+subtitle: "News and commentary from the Foundation. Open question: does the blog belong here or at the top level?"
+toc: false
+listing:
+  contents: posts
+  sort: "date desc"
+  type: default
+  categories: false
+  fields: [date, title, description, author]
+---
